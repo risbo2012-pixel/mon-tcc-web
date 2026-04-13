@@ -1,0 +1,11 @@
+{
+  "name": "Mon TCC",
+  "short_name": "Mon TCC",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#111827",
+  "lang": "fr",
+  "description": "Application personnelle de restructuration cognitive.",
+  "icons": []
+}
